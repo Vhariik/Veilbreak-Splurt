@@ -18094,6 +18094,14 @@
 	},
 /turf/open/floor/iron/dark,
 /area/station/cargo/office)
+"jvB" = (
+/obj/machinery/atmospherics/pipe/bridge_pipe/green/visible,
+/obj/machinery/atmospherics/components/binary/pump{
+	dir = 8;
+	name = "Plasma to Pure"
+	},
+/turf/open/floor/iron/dark,
+/area/station/engineering/atmos)
 "jvK" = (
 /obj/machinery/atmospherics/components/tank/air/layer4{
 	dir = 8
@@ -76825,7 +76833,7 @@ wgO
 smz
 oMA
 smz
-hoN
+jvB
 smz
 edP
 smz
