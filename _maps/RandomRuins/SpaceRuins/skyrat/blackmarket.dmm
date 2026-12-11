@@ -657,6 +657,7 @@
 /turf/open/floor/engine,
 /area/ruin/space/has_grav/powered/skyrat/blackmarket)
 "Fa" = (
+/obj/structure/cable,
 /obj/effect/spawner/random/trash/bin,
 /turf/open/floor/iron/smooth_large,
 /area/ruin/space/has_grav/powered/skyrat/blackmarket)
@@ -1342,7 +1343,7 @@ eV
 PW
 Zh
 KI
-KQ
+Fa
 yS
 Zh
 tC
@@ -1379,7 +1380,7 @@ SC
 Zh
 iF
 VX
-Fa
+iF
 Zh
 Zh
 qD
